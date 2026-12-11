@@ -68,11 +68,11 @@ Matriks `penjualan[MAX_BARANG][7]` menyimpan jumlah unit terjual. Baris menyatak
 
 | Nama | Tanggung jawab |
 |---|---|
-| Farez | Modul A: manajemen barang |
-| Diah | Modul B: transaksi dan struk |
-| Satya | Modul C: laporan mingguan |
-| Yohanes | Modul D: penyimpanan file dan data contoh |
-| Sampe | Menu utama, validasi input, integrasi, dan pengujian |
+| Sampe | Modul A: manajemen barang |
+| Farez | Modul B: transaksi dan struk |
+| Yohanes | Modul C: laporan mingguan |
+| Satya | Modul D: penyimpanan file dan data contoh |
+| Diah | Menu utama, validasi input, integrasi, dan pengujian |
 
 ## Ketentuan Teknis
 
