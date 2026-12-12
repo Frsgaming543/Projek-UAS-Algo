@@ -1,0 +1,32 @@
+
+=============== LAPORAN MINGGUAN ===============
+Periode: Senin 02-02-2026 s/d Minggu 08-02-2026
+
+Matriks penjualan (unit)
+Kode     Nama                   Sen   Sel   Rab   Kam   Jum   Sab   Min  Total
+                              02/02 03/02 04/02 05/02 06/02 07/02 08/02
+B001     Beras 5kg                0     0     0     0     0     0     0      0
+B002     Minyak Goreng 1L         0     0     0     0     0     0     0      0
+B003     Gula Pasir 1kg           0     0     0     0     0     0     0      0
+B004     Telur 1kg                0     0     0     0     0     0     0      0
+B005     Tepung Terigu 1kg        0     0     0     0     0     0     0      0
+B006     Kopi Bubuk 200g          0     0     0     0     0     0     0      0
+B007     Teh Celup                0     0     0     0     0     0     0      0
+B008     Mie Instan               0     0     0     0     0     0     0      0
+TOTAL PER HARI                    0     0     0     0     0     0     0      0
+
+Pendapatan
+  Senin  02-02-2026 : Rp 0
+  Selasa 03-02-2026 : Rp 0
+  Rabu   04-02-2026 : Rp 0
+  Kamis  05-02-2026 : Rp 0
+  Jumat  06-02-2026 : Rp 0
+  Sabtu  07-02-2026 : Rp 0
+  Minggu 08-02-2026 : Rp 0
+  Seminggu            : Rp 0
+
+Barang terlaris
+  Belum ada penjualan.
+
+Peringatan stok menipis saat ini (kurang dari 5)
+  B003 - Gula Pasir 1kg, sisa 3
