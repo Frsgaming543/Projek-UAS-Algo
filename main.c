@@ -1,13 +1,17 @@
 #include <stdio.h>
 #include "data.h"
 #include "input.h"
+<<<<<<< HEAD
 #include "akun.h"
+=======
+>>>>>>> 2b48054262498abf94792444eb2cb2d9b89c5bd9
 #include "barang.h"
 #include "penyimpanan.h"
 #include "transaksi.h"
 #include "laporan.h"
 
 /* ====================== PROGRAM UTAMA ====================== */
+<<<<<<< HEAD
 
 static void menuOwner(const char *pengguna, struct Barang barang[],
                       int penjualan[][JUMLAH_HARI], int *n, int mingguAktif,
@@ -90,3 +94,5 @@ int main(void)
     printf("Terima kasih.\n");
     return 0;
 }
+=======
+>>>>>>> 2b48054262498abf94792444eb2cb2d9b89c5bd9
