@@ -1,0 +1,2 @@
+kasir1;pass1234
+kasir2;rahasia9
