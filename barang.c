@@ -3,6 +3,8 @@
 #include <string.h>
 #include "toko.h"
 
+tesss
+
 /* Mencari posisi barang di array. Hasil -1 berarti tidak ada. */
 int cariIndeks(const struct Toko *t, const char *kode)
 {
